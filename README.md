@@ -9,4 +9,4 @@ addition, subtraction, multiplication and division.
 - Handling user input
 
 ## Screenshot
-![output](screenshot.png)
+![output](2026-12-08 (3).png )
